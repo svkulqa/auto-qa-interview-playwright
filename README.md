@@ -1,5 +1,5 @@
 
-# Playwright + TypeScript: Saucedemo UI Test
+# Playwright + TypeScript: UI Test
 
 ## ✅ Что делает этот тест:
 1. Открывает https://www.saucedemo.com/
